@@ -1,0 +1,14 @@
+README.txt
+configs/appleroulette.yml
+resourcepack/assets/appleroulette/font/menu.json
+resourcepack/assets/appleroulette/textures/font/menu.png
+resourcepack/assets/appleroulette/textures/item/blank.png
+resourcepack/assets/appleroulette/textures/item/chip_black.png
+resourcepack/assets/appleroulette/textures/item/chip_blue.png
+resourcepack/assets/appleroulette/textures/item/chip_gold.png
+resourcepack/assets/appleroulette/textures/item/chip_green.png
+resourcepack/assets/appleroulette/textures/item/chip_purple.png
+resourcepack/assets/appleroulette/textures/item/chip_red.png
+resourcepack/assets/appleroulette/textures/item/chip_sapphire.png
+resourcepack/assets/appleroulette/textures/item/chip_white.png
+resourcepack/assets/appleroulette/textures/item/table.png

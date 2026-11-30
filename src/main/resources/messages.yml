@@ -1,0 +1,123 @@
+# Сообщения AppleRoulette (MiniMessage). Цвета сервера: красный FB2200, градиент FF3C3C -> 9B1028, текст F8F0DC.
+prefix-ok: "<white>\uEBA1</white> "
+prefix-error: "<white>\uEBA0</white> "
+prefix-info: "<white>\uEBA3</white> "
+
+currency:
+  coins: "<#FFC83C><amount></#FFC83C><white>縠</white>"
+  sapphires: "<#1AB5DB><amount></#1AB5DB><white>垙</white>"
+  coins-name: "<#FFC83C>монеты"
+  sapphires-name: "<#1AB5DB>сапфиры"
+
+# Как называются ячейки стола. <number> — число.
+pocket:
+  red: "<#FB2200><number> красное"
+  black: "<#A0A0AE><number> чёрное"
+  green: "<#5BD16B><number> зелёное"
+  # Цвет чисел в истории над столом.
+  tag-red: "<#FB2200>"
+  tag-black: "<#A0A0AE>"
+  tag-green: "<#5BD16B>"
+spots:
+  red: "<#FB2200>красное"
+  black: "<#A0A0AE>чёрное"
+  even: "<#F8F0DC>чёт"
+  odd: "<#F8F0DC>нечёт"
+  low: "<#F8F0DC>1–18"
+  high: "<#F8F0DC>19–36"
+  dozen1: "<#F8F0DC>1–12"
+  dozen2: "<#F8F0DC>13–24"
+  dozen3: "<#F8F0DC>25–36"
+
+errors:
+  players-only: "<prefix-error><#F8F0DC>Команда доступна только игрокам."
+  no-permission: "<prefix-error><#F8F0DC>Недостаточно прав."
+  no-money: "<prefix-error><#F8F0DC>Недостаточно средств для ставки <bet><#F8F0DC>."
+  no-currency: "<prefix-error><#F8F0DC>Эта валюта сейчас недоступна."
+  bets-closed: "<prefix-error><#F8F0DC>Ставки сделаны — дождитесь следующего раунда."
+  bet-min: "<prefix-error><#F8F0DC>Минимальная ставка — <min><#F8F0DC>."
+  bet-max: "<prefix-error><#F8F0DC>Максимальная ставка на одно поле — <max><#F8F0DC>."
+  bet-total: "<prefix-error><#F8F0DC>Лимит ставок за раунд — <max><#F8F0DC>."
+  no-bet: "<prefix-error><#F8F0DC>На этом поле нет вашей ставки."
+  no-table: "<prefix-error><#F8F0DC>Рядом нет стола рулетки."
+  unknown-table: "<prefix-error><#F8F0DC>Стол <#FB2200><id></#FB2200> не найден."
+  table-exists: "<prefix-error><#F8F0DC>Стол <#FB2200><id></#FB2200> уже есть."
+  unknown-world: "<prefix-error><#F8F0DC>Мир <#FB2200><world></#FB2200> не найден."
+  bad-number: "<prefix-error><#F8F0DC>Число должно быть от 0 до 36."
+  table-busy: "<prefix-error><#F8F0DC>За этим столом уже идёт раунд."
+  model-missing: "<prefix-error><#F8F0DC>Модель стола ещё не загружена BetterModel — стол появится после загрузки."
+  no-item: "<prefix-error><#F8F0DC>Предмет «Стол рулетки» недоступен: нужен ItemsAdder (после установки плагина — <#FB2200>/iazip</#FB2200>)."
+
+bets:
+  placed: "<prefix-ok><#F8F0DC>Ставка <bet> <#F8F0DC>на <spot><#F8F0DC> принята."
+  removed: "<prefix-info><#F8F0DC>Ставка <bet> <#F8F0DC>на <spot><#F8F0DC> снята."
+  cleared: "<prefix-info><#F8F0DC>Ваши ставки сняты, возвращено <bet><#F8F0DC>."
+  refund: "<prefix-info><#F8F0DC>Рулетка остановлена, ставка <bet> <#F8F0DC>возвращена."
+
+round:
+  no-more-bets: "<prefix-info><#F8F0DC>Рулетка: ставки сделаны, ставок больше нет!"
+  result: "<prefix-info><#F8F0DC>Рулетка: выпало <pocket>"
+  win: "<prefix-ok><#F8F0DC>Рулетка: ваш выигрыш <win><#F8F0DC>!"
+  lose: "<prefix-error><#F8F0DC>Рулетка: ставки не сыграли."
+
+# Надпись над столом.
+holo:
+  title: "<#8E0F22>[<gradient:#FF3C3C:#9B1028><b>РУЛЕТКА</b></gradient><#8E0F22>]"
+  waiting: "<#F8F0DC>Ожидание ставок"
+  betting: "<#F8F0DC>Ставки принимаются: <#FB2200><seconds> сек."
+  spinning: "<#FB2200>Вращение…"
+  result: "<#F8F0DC>Выпало: <pocket>"
+  bank: "<#9C8C80>Игроков: <#F8F0DC><players></#F8F0DC> · Банк: <bank>"
+  history: "<#9C8C80>История: <history>"
+  hint: "<#FB2200>» <#F8F0DC>Нажмите на стол, чтобы сделать ставку"
+
+menu:
+  title: "<#3A0A12>Рулетка"
+  # Заголовок меню с нарисованным фоном (используется, когда установлен ItemsAdder).
+  title-painted: "<#F8F0DC>Рулетка"
+  number-lore:
+    - "<#9C8C80>Выплата: <#F8F0DC>x<payout>"
+    - "<#9C8C80>Ваша ставка: <stake>"
+    - ""
+    - "<#FB2200>ЛКМ <#F8F0DC>— поставить <chip>"
+    - "<#FB2200>ПКМ <#F8F0DC>— снять ставку"
+  no-stake: "<#9C8C80>нет"
+  chip: "<#F8F0DC>Фишка: <chip>"
+  chip-lore:
+    - "<#9C8C80>Баланс: <balance>"
+    - ""
+    - "<#FB2200>ЛКМ <#F8F0DC>— фишка крупнее"
+    - "<#FB2200>ПКМ <#F8F0DC>— фишка мельче"
+  chip-up: "<#FB2200>Фишка крупнее"
+  chip-down: "<#FB2200>Фишка мельче"
+  currency: "<#F8F0DC>Валюта: <currency>"
+  currency-lore:
+    - "<#9C8C80>Нажмите, чтобы сменить валюту"
+  stakes: "<#F8F0DC>Ваши ставки"
+  stakes-empty: "<#9C8C80>Ставок пока нет"
+  stakes-line: "<#9C8C80>• <spot><#9C8C80>: <bet>"
+  clear: "<#FB2200>Снять все ставки"
+  clear-lore:
+    - "<#9C8C80>Вернуть все ставки этого раунда"
+  status: "<#F8F0DC>Раунд"
+  status-waiting: "<#9C8C80>Сделайте первую ставку — раунд начнётся"
+  status-betting: "<#9C8C80>Ставки принимаются: <#FB2200><seconds> сек."
+  status-spinning: "<#FB2200>Колесо вращается…"
+  status-result: "<#9C8C80>Выпало: <pocket>"
+  status-history: "<#9C8C80>История: <history>"
+
+admin:
+  created: "<prefix-ok><#F8F0DC>Стол <#FB2200><id></#FB2200> поставлен: <#FB2200><world> <x> <y> <z>"
+  removed: "<prefix-ok><#F8F0DC>Стол <#FB2200><id></#FB2200> убран."
+  list-empty: "<prefix-info><#F8F0DC>Столов пока нет. Поставить: <#FB2200>/rtable create"
+  list-header: "<prefix-info><#F8F0DC>Столы рулетки:"
+  list-entry: "<#9C8C80>• <#FB2200><id></#FB2200> <#F8F0DC><world> <x> <y> <z> <#9C8C80>(<state>)"
+  state-active: "работает"
+  state-no-model: "ждёт модель BetterModel"
+  state-no-world: "мир не загружен"
+  reloaded: "<prefix-ok><#F8F0DC>AppleRoulette перезагружен."
+  spin: "<prefix-ok><#F8F0DC>Приём ставок закрыт, колесо запущено."
+  spin-idle: "<prefix-error><#F8F0DC>За столом нет ставок — запускать нечего. Проверить анимацию: <#FB2200>/rtable test <стол> <число>"
+  test: "<prefix-ok><#F8F0DC>Пробное вращение: шарик остановится на <pocket><#F8F0DC>."
+  given: "<prefix-ok><#F8F0DC>Предмет «Стол рулетки» выдан игроку <#FB2200><player></#FB2200>."
+  usage: "<prefix-info><#F8F0DC>Столы: <#FB2200>/rtable create [имя]</#FB2200> — там, где стоите; <#FB2200>/rtable create <имя> <мир> <x> <y> <z> [поворот]</#FB2200> — по координатам; <#FB2200>/rtable remove [имя]</#FB2200>; <#FB2200>/rtable list</#FB2200>; <#FB2200>/rtable tp <имя></#FB2200>; <#FB2200>/rtable spin [имя]</#FB2200> — закрыть ставки сейчас; <#FB2200>/rtable test <имя> <0-36></#FB2200> — показать анимацию; <#FB2200>/rtable give [игрок]</#FB2200>; <#FB2200>/rtable reload</#FB2200>."

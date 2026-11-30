@@ -1,0 +1,74 @@
+# Создано генератором pack/gen/build.py плагина AppleRoulette. Файл перезаписывается при обновлении плагина.
+info:
+  namespace: appleroulette
+items:
+  table:
+    display_name: "Стол рулетки"
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/table.png
+  chip_white:
+    display_name: "Белая фишка"
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/chip_white.png
+  chip_red:
+    display_name: "Красная фишка"
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/chip_red.png
+  chip_blue:
+    display_name: "Синяя фишка"
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/chip_blue.png
+  chip_green:
+    display_name: "Зелёная фишка"
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/chip_green.png
+  chip_black:
+    display_name: "Чёрная фишка"
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/chip_black.png
+  chip_purple:
+    display_name: "Фиолетовая фишка"
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/chip_purple.png
+  chip_gold:
+    display_name: "Золотая фишка"
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/chip_gold.png
+  chip_sapphire:
+    display_name: "Сапфировая фишка"
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/chip_sapphire.png
+  blank:
+    display_name: " "
+    resource:
+      material: PAPER
+      generate: true
+      textures:
+        - item/blank.png

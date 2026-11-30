@@ -1,0 +1,20 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue000": -8,
+        "\ue002": -169
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "appleroulette:font/menu.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": [
+        "\ue001"
+      ]
+    }
+  ]
+}

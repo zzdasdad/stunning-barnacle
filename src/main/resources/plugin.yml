@@ -1,0 +1,22 @@
+name: AppleRoulette
+version: '${version}'
+main: fun.applecube.roulette.AppleRoulette
+api-version: '1.21'
+author: APPLECUBE
+description: 'Рулетка с 3D-столом: колесо вращается, шарик останавливается на выпавшем числе. BetterModel + ItemsAdder.'
+depend: [BetterModel]
+softdepend: [ItemsAdder, Vault, PlayerPoints]
+
+commands:
+  rtable:
+    description: Стол рулетки
+    usage: /rtable
+    aliases: [roulettetable, rstol]
+
+permissions:
+  appleroulette.use:
+    description: Делать ставки за столом рулетки
+    default: true
+  appleroulette.admin:
+    description: Ставить и убирать столы, перезагрузка (/rtable create|remove|list|tp|spin|test|give|reload)
+    default: op

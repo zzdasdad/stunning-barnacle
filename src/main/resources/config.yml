@@ -1,0 +1,85 @@
+# AppleRoulette — рулетка с 3D-столом (модель BetterModel, фишки ItemsAdder).
+#
+# Стол ставится командой /rtable create — там, где вы стоите (право appleroulette.admin),
+# либо предметом «Стол рулетки» (/rtable give): правый клик по блоку. Убрать — /rtable remove.
+# Игрок нажимает на стол, выбирает фишку и ставит на число, цвет, чёт/нечёт, половину или дюжину.
+# Раунд начинается с первой ставки. Колесо и шарик — анимация модели: шарик всегда останавливается
+# в ячейке выпавшего числа (европейская рулетка, 0–36).
+
+model:
+  # Имя модели BetterModel. Модель лежит внутри плагина; чтобы подменить её своей,
+  # положите .bbmodel с таким же именем в plugins/BetterModel/models (кости и анимации должны совпадать).
+  name: appleroulette_table
+  # Размер стола: 1.0 — три блока в диаметре.
+  scale: 1.0
+  # Медленное вращение колеса между раундами.
+  idle-rotation: true
+  # С какого расстояния (в блоках) игрокам показывается стол.
+  view-distance: 48
+  # Невидимые барьеры на месте стола, чтобы сквозь него нельзя было пройти.
+  collision: true
+
+round:
+  # Секунды: приём ставок (с первой ставки) и показ результата.
+  # Вращение длится столько, сколько идёт анимация модели (9 секунд).
+  betting-seconds: 30
+  result-seconds: 7
+  # Сколько последних чисел показывать над столом.
+  history: 10
+  # На каком расстоянии (в блоках) слышны звуки стола и видно сообщение о выпавшем числе.
+  announce-radius: 24
+
+# Выплаты: во сколько раз возвращается ставка при выигрыше (вместе с самой ставкой).
+payouts:
+  number: 36.0
+  colour: 2.0
+  parity: 2.0
+  half: 2.0
+  dozen: 3.0
+
+# Валюты: coins — Vault, sapphires — PlayerPoints. min/max — одна ставка, max-total — все ставки игрока за раунд.
+# chips — номиналы фишек в меню; item — предмет ItemsAdder, fallback — ванильный предмет, если ItemsAdder нет.
+currencies:
+  coins:
+    enabled: true
+    min: 100
+    max: 1000000
+    max-total: 5000000
+    chips:
+      - {value: 100, item: "appleroulette:chip_white", fallback: WHITE_CONCRETE}
+      - {value: 1000, item: "appleroulette:chip_red", fallback: RED_CONCRETE}
+      - {value: 10000, item: "appleroulette:chip_blue", fallback: BLUE_CONCRETE}
+      - {value: 100000, item: "appleroulette:chip_green", fallback: GREEN_CONCRETE}
+      - {value: 1000000, item: "appleroulette:chip_black", fallback: BLACK_CONCRETE}
+  sapphires:
+    enabled: true
+    min: 1
+    max: 5000
+    max-total: 20000
+    chips:
+      - {value: 1, item: "appleroulette:chip_sapphire", fallback: LIGHT_BLUE_CONCRETE}
+      - {value: 10, item: "appleroulette:chip_purple", fallback: PURPLE_CONCRETE}
+      - {value: 100, item: "appleroulette:chip_gold", fallback: YELLOW_CONCRETE}
+      - {value: 1000, item: "appleroulette:chip_black", fallback: BLACK_CONCRETE}
+
+# Звуки: ключ, громкость, высота. Пустая строка — без звука.
+sounds:
+  bet: "minecraft:block.amethyst_block.hit, 0.8, 1.4"
+  no-more-bets: "minecraft:block.note_block.bell, 1.0, 0.8"
+  tick: "minecraft:block.wooden_button.click_on, 0.7, 1.7"
+  bounce: "minecraft:block.bamboo_wood_button.click_on, 0.9, 1.2"
+  result: "minecraft:block.note_block.chime, 1.0, 1.0"
+  win: "minecraft:entity.player.levelup, 0.8, 1.3"
+  lose: "minecraft:block.note_block.bass, 0.8, 0.7"
+
+resource-pack:
+  # Плагин сам кладёт фишки и предмет стола в plugins/ItemsAdder/contents/appleroulette
+  # (и обновляет их, когда они меняются в новой версии плагина).
+  install-itemsadder-content: true
+  # После обновления ресурсов или модели плагин сам выполняет /iazip, как только ItemsAdder и BetterModel загрузятся.
+  auto-iazip: true
+
+menu:
+  # Меню ставок с нарисованным столом (фон и фишки из ресурспака ItemsAdder).
+  # false — обычное меню из ванильных предметов; оно же показывается, если ItemsAdder не установлен.
+  textured: true
